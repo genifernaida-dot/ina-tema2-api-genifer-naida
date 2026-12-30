@@ -39,3 +39,12 @@ Acest proiect reprezintă o aplicație web realizată cu HTML, CSS și JavaScrip
 ## Autor
 
 Realizat pentru Tema 2 – Informatică Aplicată.
+## Verificări recomandate
+
+Pentru verificarea aplicației se pot testa următoarele funcționalități:
+
+- afișarea listei de 50 de persoane;
+- căutarea după nume;
+- filtrarea persoanelor după grup;
+- încărcarea unui utilizator aleatoriu prin Random User API;
+- afișarea mesajelor în cazul unei erori de încărcare.
