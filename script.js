@@ -2,7 +2,7 @@
 // =====================================
 // 1. LISTA CELOR 50 DE PERSOANE
 // =====================================
-
+// Lista centralizată a celor 50 de persoane, folosită pentru afișare și filtrare.
 const people = [
     "AMARIEI M. LUCIAN",
     "CHEPEHA H. ALEKSANDR",
