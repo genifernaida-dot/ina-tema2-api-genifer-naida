@@ -1,0 +1,51 @@
+
+ 
+<body>
+    <header>
+        <h1>Lista celor 50 de persoane</h1>
+        <p>Proiect Informatică Aplicată</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Căutare persoane</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Caută după nume, număr sau grup..."
+            >
+
+            <p id="resultCount"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Număr</th>
+                        <th>Grup</th>
+                        <th>Nume</th>
+                    </tr>
+                </thead>
+                <tbody id="peopleTable"></tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Random User API</h2>
+<button id="loadButton">
+    Încarcă o persoană
+</button>
+          
+
+            <p id="status"></p>
+
+            <div id="personResult">
+                <img id="personImage" src="" alt="Persoană">
+                <h3 id="personName"></h3>
+                <p id="personEmail"></p>
+                <p id="personLocation"></p>
+            </div>
+        </section>
+    </main>
+</body>
+
